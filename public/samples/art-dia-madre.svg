@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+  <defs>
+    <linearGradient id="crestGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4A259" />
+      <stop offset="50%" stop-color="#F6D585" />
+      <stop offset="100%" stop-color="#B88339" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="1200" fill="#FFFFFF" />
+
+  <!-- Floral Laurel Wreath -->
+  <circle cx="600" cy="510" r="330" fill="#FDF2F7" opacity="0.7" />
+  <circle cx="600" cy="510" r="306" fill="none" stroke="url(#crestGold)" stroke-width="6" />
+  <circle cx="600" cy="510" r="284" fill="none" stroke="#0B254E" stroke-width="2" opacity="0.3" />
+
+  <!-- Decorative roses around wreath -->
+  <g>
+    <circle cx="332" cy="360" r="44" fill="#F472B6" />
+    <circle cx="332" cy="360" r="26" fill="#D61977" />
+    <circle cx="332" cy="360" r="10" fill="#FCE7F3" />
+
+    <circle cx="868" cy="360" r="44" fill="#F472B6" />
+    <circle cx="868" cy="360" r="26" fill="#D61977" />
+    <circle cx="868" cy="360" r="10" fill="#FCE7F3" />
+
+    <circle cx="600" cy="204" r="52" fill="#F9A8D4" />
+    <circle cx="600" cy="204" r="32" fill="#D61977" />
+    <circle cx="600" cy="204" r="12" fill="#FFFFFF" />
+
+    <circle cx="375" cy="705" r="36" fill="#F9A8D4" />
+    <circle cx="375" cy="705" r="18" fill="#D61977" />
+
+    <circle cx="825" cy="705" r="36" fill="#F9A8D4" />
+    <circle cx="825" cy="705" r="18" fill="#D61977" />
+  </g>
+
+  <!-- Tiny crown above MAMÁ -->
+  <path d="M535 372 L552 315 L580 348 L600 302 L620 348 L648 315 L665 372 Z" fill="url(#crestGold)" stroke="#0B254E" stroke-width="4" stroke-linejoin="round" />
+
+  <!-- Centerpiece Typography -->
+  <text x="600" y="518" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="112" fill="#0B254E" letter-spacing="10">MAMÁ</text>
+  <line x1="415" y1="556" x2="785" y2="556" stroke="#D61977" stroke-width="4" />
+  <text x="600" y="622" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="44" fill="#D61977" letter-spacing="2">mi lugar favorito</text>
+
+  <!-- Ribbon Banner -->
+  <path d="M310 885 L890 885 L858 935 L890 985 L310 985 L342 935 Z" fill="#0B254E" />
+  <text x="600" y="947" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-weight="700" font-size="32" fill="#FFFFFF" letter-spacing="8">EDICIÓN CON AMOR</text>
+  <text x="600" y="1055" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#0B254E" opacity="0.65" letter-spacing="6">HECHO POR GARMINO STUDIO</text>
+</svg>

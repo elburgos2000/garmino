@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+  <rect width="1200" height="1200" fill="#FFFFFF" />
+  <!-- Soft blush editorial backdrop oval -->
+  <ellipse cx="600" cy="495" rx="345" ry="345" fill="#FDF2F7" />
+  <ellipse cx="600" cy="495" rx="320" ry="320" fill="none" stroke="#D61977" stroke-width="3" stroke-dasharray="10 10" opacity="0.5" />
+
+  <!-- Chic minimalist iced latte / coffee glass illustration -->
+  <g transform="translate(600 475)">
+    <!-- Ribbon bow on straw -->
+    <path d="M22 -238 L60 -298" stroke="#D61977" stroke-width="11" stroke-linecap="round" />
+    <path d="M35 -252 C-15 -286, -40 -238, 12 -224 C-32 -204, -4 -170, 35 -224" fill="#F9A8D4" stroke="#0B254E" stroke-width="4" />
+    <path d="M40 -252 C92 -286, 114 -238, 62 -224 C104 -204, 78 -170, 40 -224" fill="#F9A8D4" stroke="#0B254E" stroke-width="4" />
+    <circle cx="37" cy="-234" r="10" fill="#D61977" stroke="#0B254E" stroke-width="3" />
+
+    <!-- Glass body -->
+    <path d="M-125 -165 L125 -165 L92 178 C88 202, -88 202, -92 178 Z" fill="#FFFFFF" stroke="#0B254E" stroke-width="7" />
+    <!-- Latte swirl fill -->
+    <path d="M-112 -65 Q-50 -92 0 -64 T112 -65 L86 168 C82 186, -82 186, -86 168 Z" fill="#E8B89A" opacity="0.72" />
+    <path d="M-104 12 Q-35 -18 20 14 T100 22 L86 168 C82 186, -82 186, -86 168 Z" fill="#B57B5A" opacity="0.55" />
+    <!-- Ice cubes -->
+    <rect x="-72" y="-128" width="54" height="54" rx="10" transform="rotate(-12 -45 -101)" fill="#FFF8FA" stroke="#0B254E" stroke-width="4" opacity="0.92" />
+    <rect x="8" y="-138" width="56" height="56" rx="10" transform="rotate(14 36 -110)" fill="#FFF8FA" stroke="#0B254E" stroke-width="4" opacity="0.92" />
+    <rect x="-25" y="-58" width="52" height="52" rx="10" transform="rotate(8 1 -32)" fill="#FFF8FA" stroke="#0B254E" stroke-width="4" opacity="0.88" />
+    <!-- Tiny heart on glass -->
+    <path d="M0 78 C-14 60, -40 72, -26 94 C-16 110, 0 120, 0 120 C0 120, 16 110, 26 94 C40 72, 14 60, 0 78 Z" fill="#D61977" />
+  </g>
+
+  <!-- Four-point stars -->
+  <g fill="#F9C018">
+    <path d="M325 320 Q332 348 360 355 Q332 362 325 390 Q318 362 290 355 Q318 348 325 320 Z" />
+    <path d="M875 340 Q881 364 905 370 Q881 376 875 400 Q869 376 845 370 Q869 364 875 340 Z" />
+  </g>
+  <g fill="#09A6E6" opacity="0.75">
+    <circle cx="348" cy="560" r="9" />
+    <circle cx="852" cy="520" r="8" />
+  </g>
+
+  <!-- Parisian Chic Typography -->
+  <text x="600" y="902" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="64" fill="#0B254E" letter-spacing="5">CAFÉ, CALMA</text>
+  <text x="600" y="974" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" font-size="58" fill="#D61977" letter-spacing="4">&amp; mucha magia</text>
+  <text x="600" y="1044" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-weight="700" font-size="22" fill="#0B254E" opacity="0.62" letter-spacing="8">SELF-LOVE CLUB · BOGOTÁ</text>
+</svg>

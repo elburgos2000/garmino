@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+  <defs>
+    <linearGradient id="moonGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCE7F3" />
+      <stop offset="50%" stop-color="#E0F2FE" />
+      <stop offset="100%" stop-color="#F5D0FE" />
+    </linearGradient>
+    <linearGradient id="crescentGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="1200" fill="#FFFFFF" />
+
+  <!-- Dreamy pastel anime frame -->
+  <rect x="145" y="120" width="910" height="670" rx="44" fill="url(#moonGlow)" stroke="#0B254E" stroke-width="6" />
+  <rect x="168" y="143" width="864" height="624" rx="30" fill="none" stroke="#FFFFFF" stroke-width="3" />
+
+  <!-- Glowing Crescent Moon -->
+  <path d="M655 245 A210 210 0 1 0 655 645 A162 162 0 1 1 655 245 Z" fill="url(#crescentGold)" stroke="#0B254E" stroke-width="6" />
+
+  <!-- Coquette Silk Pink Ribbon Bow -->
+  <g transform="translate(600 660)">
+    <path d="M0 0 C-110 -80, -170 20, -65 45 L-115 115 L-55 95 L-15 35 Z" fill="#F472B6" stroke="#0B254E" stroke-width="5" stroke-linejoin="round" />
+    <path d="M0 0 C110 -80, 170 20, 65 45 L115 115 L55 95 L15 35 Z" fill="#F472B6" stroke="#0B254E" stroke-width="5" stroke-linejoin="round" />
+    <circle cx="0" cy="12" r="24" fill="#D61977" stroke="#0B254E" stroke-width="5" />
+  </g>
+
+  <!-- Floating Sakura Petals & Anime Sparkles -->
+  <g fill="#F9A8D4" stroke="#D61977" stroke-width="2.5">
+    <path d="M320 270 C345 235, 385 260, 358 302 C335 305, 310 292, 320 270 Z" />
+    <path d="M840 280 C875 250, 905 288, 868 320 C845 318, 828 298, 840 280 Z" />
+    <path d="M295 540 C328 518, 358 552, 325 582 C302 578, 285 560, 295 540 Z" />
+    <path d="M845 550 C880 526, 912 562, 875 592 C850 588, 835 568, 845 550 Z" />
+  </g>
+  <g fill="#FFFFFF" stroke="#0B254E" stroke-width="3">
+    <path d="M740 330 Q748 366 784 374 Q748 382 740 418 Q732 382 696 374 Q732 366 740 330 Z" />
+    <path d="M405 420 Q410 444 434 450 Q410 456 405 480 Q400 456 376 450 Q400 444 405 420 Z" />
+  </g>
+  <text x="895" y="232" text-anchor="end" font-family="sans-serif" font-weight="800" font-size="38" fill="#0B254E" letter-spacing="6">桜 · 夢</text>
+
+  <!-- Editorial Kawaii Anime Typography -->
+  <text x="600" y="900" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="68" fill="#0B254E" letter-spacing="8">SAKURA MOON</text>
+  <text x="600" y="968" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-weight="700" font-size="30" fill="#D61977" letter-spacing="10">COQUETTE ANIME EDITION</text>
+  <line x1="340" y1="1008" x2="860" y2="1008" stroke="#09A6E6" stroke-width="5" stroke-linecap="round" />
+</svg>
